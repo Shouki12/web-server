@@ -1,0 +1,16 @@
+h1 {
+  color: blue;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid gray;
+
+}
+
+button {
+  padding: 10px;
+  border: 1px solid gray;
+  color: blueviolet;
+  background: orange;
+}
